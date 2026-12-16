@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f6eee5"/>
+  <ellipse cx="600" cy="450" rx="290" ry="55" fill="#e9d9c6" stroke="#bda58e" stroke-width="9"/>
+  <ellipse cx="600" cy="435" rx="255" ry="43" fill="#f9f2e8" stroke="#d2bea8" stroke-width="7"/>
+  <path d="M378 307c0-75 99-118 222-118s222 43 222 118v91c0 48-99 81-222 81s-222-33-222-81z" fill="#edc0c5"/>
+  <ellipse cx="600" cy="307" rx="222" ry="107" fill="#f0b5c3" stroke="#fff" stroke-width="9"/>
+  <path d="M475 290q14-46 28 0t28 0 28 0m47 0q14-46 28 0t28 0 28 0" fill="none" stroke="#fff6e8" stroke-width="15" stroke-linecap="round"/>
+  <rect x="527" y="201" width="16" height="58" rx="5" fill="#9fbea0"/><rect x="589" y="186" width="16" height="73" rx="5" fill="#f0d384"/><rect x="651" y="201" width="16" height="58" rx="5" fill="#b9cddd"/>
+  <path d="M535 193q-14-23 0-33 14 14 0 33m62-6q-14-25 0-37 14 16 0 37m62 6q-14-23 0-33 14 14 0 33" fill="#f0b45d"/>
+  <text x="600" y="90" text-anchor="middle" fill="#594f4b" font-family="Trebuchet MS,sans-serif" font-size="48" font-weight="600">A little cake for a big day.</text>
+  <text x="600" y="560" text-anchor="middle" fill="#bd8289" font-family="Trebuchet MS,sans-serif" font-size="25">SUGARCUBE · A TINY CELEBRATION STUDIO</text>
+</svg>

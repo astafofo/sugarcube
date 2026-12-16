@@ -1,0 +1,137 @@
+:root {
+  color-scheme: light;
+  --ink: #594f4b;
+  --muted: #9e938c;
+  --paper: #fcfaf5;
+  --vanilla: #f6eee5;
+  --pink: #e8a5ae;
+  --pistachio: #b7cba8;
+  --blue: #b9cddd;
+  --line: #eae3db;
+  font-family: "Fredoka", "Trebuchet MS", sans-serif;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; background: var(--paper); color: var(--ink); }
+button, input { font: inherit; }
+button { cursor: pointer; color: inherit; }
+.bakery { width: min(1120px, calc(100% - 58px)); margin: 0 auto; }
+.topbar { display: flex; align-items: center; justify-content: space-between; height: 80px; border-bottom: 1px solid var(--line); }
+.brand { display: flex; align-items: center; gap: 9px; color: var(--ink); font-size: 19px; font-weight: 600; letter-spacing: -.05em; text-decoration: none; }
+.brand-mark { display: grid; width: 36px; height: 36px; place-items: center; border-radius: 50% 50% 50% 8px; background: #e8a5ae; color: white; font: 28px "Gaegu", cursive; transform: rotate(-8deg); }
+.brand small { display: block; margin-top: -1px; color: #a6998d; font: 12px "Gaegu", cursive; letter-spacing: 0; }
+.top-message { color: #a89c91; font: 18px "Gaegu", cursive; }
+.top-message span { color: #d4909d; }
+.share-button { display: inline-flex; align-items: center; gap: 7px; padding: 10px 15px; border: 1px solid #ead8d5; border-radius: 99px; background: #fffdf9; color: #bd7d84; font-size: 12px; }
+.share-button:hover { background: #fff4f3; }
+.intro { display: flex; align-items: end; justify-content: space-between; gap: 28px; padding: 40px 0 28px; }
+.eyebrow, .section-label { margin: 0 0 8px; color: #c28a89; font-size: 9px; font-weight: 500; letter-spacing: .14em; }
+h1 { margin: 0; font-size: 38px; line-height: 1.12; font-weight: 500; letter-spacing: -.07em; }
+h1 em { color: #c77f8b; font: 42px/1 "Gaegu", cursive; letter-spacing: -.02em; }
+.intro-copy { max-width: 300px; margin: 0 0 4px; color: #94877f; font: 20px/1.35 "Gaegu", cursive; }
+.studio { overflow: hidden; border: 1px solid #e8ded6; border-radius: 20px; background: #fffefa; box-shadow: 0 18px 45px rgb(87 67 54 / 8%); }
+.studio-toolbar { display: flex; align-items: center; justify-content: space-between; padding: 17px 22px 14px; }
+.section-label { font-size: 8px; }
+h2 { margin: 4px 0 0; font-size: 18px; font-weight: 500; letter-spacing: -.04em; }
+.toolbar-right { display: flex; gap: 7px; }
+.icon-tool { display: inline-flex; align-items: center; justify-content: center; gap: 5px; width: 34px; height: 33px; border: 1px solid #e8e1da; border-radius: 9px; background: #fff; color: #8d817a; font-size: 19px; }
+.icon-tool:hover:not(:disabled) { background: #fff4f1; }
+.icon-tool:disabled { opacity: .4; cursor: not-allowed; }
+.icon-tool:has(.download-label) { width: auto; padding: 0 10px; font-size: 14px; }
+.download-label { font-size: 10px; }
+.scene { position: relative; display: flex; min-height: 355px; align-items: center; justify-content: center; overflow: hidden; padding: 18px 20px; background: #f6eee5 url("assets/bakery-counter.svg") center/cover; }
+.scene::before { position: absolute; inset: 0; content: ""; background: linear-gradient(90deg, rgb(255 250 241 / 19%), transparent 25%, transparent 76%, rgb(255 250 241 / 25%)); pointer-events: none; }
+.canvas-wrap { position: relative; z-index: 1; width: min(76%, 750px); }
+#cake-canvas { display: block; width: 100%; height: auto; aspect-ratio: 960 / 640; border-radius: 12px; touch-action: none; cursor: crosshair; }
+.canvas-help { position: absolute; left: 50%; bottom: 1px; padding: 5px 12px; border-radius: 99px; background: rgb(255 252 245 / 84%); color: #998b7e; font: 15px "Gaegu", cursive; white-space: nowrap; transform: translateX(-50%); pointer-events: none; }
+.scene-tag { position: absolute; z-index: 1; top: 26px; left: 23px; padding: 9px 10px; border: 1px solid rgb(196 142 122 / 45%); border-radius: 50%; color: #b88774; font: 11px/1.08 "Gaegu", cursive; text-align: center; transform: rotate(-12deg); }
+.order-slip { position: absolute; z-index: 2; right: 23px; bottom: 17px; width: 173px; min-height: 119px; padding: 12px 14px 9px; background: #fffaf0; box-shadow: 2px 6px 12px rgb(78 61 47 / 12%); transform: rotate(2deg); }
+.order-slip::before { position: absolute; top: -6px; left: 50%; width: 46px; height: 12px; background: #e3c9b4; content: ""; opacity: .72; transform: translateX(-50%) rotate(-2deg); }
+.slip-title, .slip-line, .slip-bottom { display: flex; justify-content: space-between; align-items: center; }
+.slip-title { padding-bottom: 6px; border-bottom: 1px dashed #d9c9b6; color: #a38c76; font-size: 7px; letter-spacing: .08em; }
+.slip-title span:last-child { color: #ce8b91; font: 14px "Gaegu", cursive; }
+.slip-line { padding-top: 6px; color: #a29282; font-size: 7px; }
+.slip-line strong { max-width: 110px; overflow: hidden; color: #645550; font: 17px "Gaegu", cursive; text-overflow: ellipsis; white-space: nowrap; }
+.slip-message { min-height: 22px; overflow: hidden; color: #86746a; font: 14px "Gaegu", cursive; text-overflow: ellipsis; white-space: nowrap; }
+.slip-bottom { padding-top: 5px; border-top: 1px dashed #e2d5c5; color: #b19d8a; font-size: 7px; }
+.recipient-actions { display: flex; align-items: center; justify-content: center; gap: 20px; padding: 17px; border-top: 1px solid #f0e9e1; }
+.recipient-actions p { margin: 0; color: #998a80; font: 18px "Gaegu", cursive; }
+.button { min-height: 39px; padding: 0 15px; border-radius: 99px; font-size: 11px; }
+.button-pink { border: 0; background: #d58e9b; color: white; }
+.button-pink:hover { background: #c77f8e; }
+.button-outline { border: 1px solid #e7d8d1; background: #fff; color: #9a8178; }
+.editor { padding: 18px 22px 20px; }
+.editor-row { display: flex; align-items: start; gap: 27px; padding-bottom: 15px; }
+.editor-row + .editor-row { padding-top: 14px; padding-bottom: 0; border-top: 1px solid #f0e9e2; }
+.control-group { min-width: 0; margin: 0; padding: 0; border: 0; }
+.control-group legend, .personalize label { margin-bottom: 8px; color: #a19489; font-size: 8px; letter-spacing: .09em; }
+.choice-row { display: flex; flex-wrap: wrap; gap: 6px; }
+.choice, .flavor-choice { min-height: 30px; padding: 0 10px; border: 1px solid #eae1d9; border-radius: 99px; background: #fffdfa; color: #90837a; font-size: 10px; }
+.choice:hover, .flavor-choice:hover { border-color: #dfb2b1; background: #fff6f3; }
+.choice.active, .flavor-choice.active { border-color: #d9979d; background: #fae9e8; color: #a56e76; }
+.flavor-row { max-width: 370px; }
+.flavor-choice { padding: 0 9px; }
+.swatches { display: flex; gap: 7px; padding-top: 2px; }
+.swatch { width: 24px; height: 24px; border: 2px solid white; border-radius: 50%; background: var(--swatch); box-shadow: 0 0 0 1px #ddd4cc; }
+.swatch.active { box-shadow: 0 0 0 2px #c88d91; }
+.second-row { align-items: center; }
+.personalize { display: grid; grid-template-columns: auto minmax(110px, 1fr); align-items: center; gap: 7px 10px; flex: 1; }
+.personalize label { margin: 0; white-space: nowrap; }
+.personalize input { width: 100%; min-width: 0; padding: 5px 0; border: 0; border-bottom: 1px dashed #d9cdc2; outline: 0; background: transparent; color: #665751; font: 16px "Gaegu", cursive; }
+.personalize input::placeholder { color: #c2b5a8; }
+.below-studio { display: flex; justify-content: space-between; gap: 12px; padding: 12px 22px; border-top: 1px solid #f0e9e2; color: #a39a91; font: 14px "Gaegu", cursive; }
+footer { display: flex; justify-content: space-between; gap: 12px; padding: 20px 2px 27px; color: #a89d94; font: 15px "Gaegu", cursive; }
+dialog { width: min(460px, calc(100% - 30px)); padding: 33px; border: 1px solid #e8ded6; border-radius: 19px; background: #fffefa; color: var(--ink); box-shadow: 0 24px 80px rgb(68 52 42 / 20%); }
+dialog::backdrop { background: rgb(71 58 51 / 38%); backdrop-filter: blur(4px); }
+dialog h2 { margin: 5px 0 8px; font-size: 24px; }
+dialog > p:not(.eyebrow):not(.share-status) { color: #95887e; font: 17px/1.45 "Gaegu", cursive; }
+.dialog-close-form { position: absolute; top: 10px; right: 13px; }
+.close-dialog { border: 0; background: transparent; color: #9e9288; font-size: 24px; }
+.dialog-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.share-status { min-height: 1.2em; margin: 12px 0 0; color: #9b7c76; font: 14px "Gaegu", cursive; }
+.recipient-mode .editor, .recipient-mode .below-studio { display: none; }
+.recipient-mode .scene { min-height: 430px; }
+button:focus-visible, input:focus-visible { outline: 3px solid #bd8da1; outline-offset: 3px; }
+@media (max-width: 800px) {
+  .bakery { width: min(100% - 32px, 660px); }
+  .topbar { height: 67px; }
+  .top-message { display: none; }
+  .intro { align-items: start; flex-direction: column; gap: 10px; padding: 28px 0 21px; }
+  h1 { font-size: 32px; }
+  h1 em { font-size: 37px; }
+  .intro-copy { max-width: 390px; margin: 0; font-size: 18px; }
+  .studio-toolbar { padding: 15px 15px 12px; }
+  .scene { min-height: 310px; padding: 10px 5px; }
+  .canvas-wrap { width: 100%; }
+  .scene-tag { top: 10px; left: 8px; font-size: 9px; }
+  .order-slip { right: 8px; bottom: 10px; width: 144px; min-height: 102px; padding: 10px 11px 7px; }
+  .slip-message { min-height: 17px; font-size: 12px; }
+  .slip-line strong { font-size: 15px; }
+  .editor { padding: 16px 15px 18px; }
+  .editor-row { flex-wrap: wrap; gap: 16px 22px; }
+  .second-row { align-items: start; }
+  .personalize { min-width: 100%; }
+  .below-studio { padding-right: 15px; padding-left: 15px; font-size: 12px; }
+  footer { flex-direction: column; gap: 3px; }
+}
+@media (max-width: 440px) {
+  .bakery { width: calc(100% - 22px); }
+  .brand { font-size: 16px; }
+  .share-button { padding: 9px 10px; font-size: 10px; }
+  .studio { border-radius: 14px; }
+  .studio-toolbar h2 { font-size: 15px; }
+  .icon-tool { width: 30px; height: 30px; }
+  .download-label { display: none; }
+  .scene { min-height: 245px; }
+  .order-slip { width: 125px; min-height: 92px; }
+  .slip-title { font-size: 6px; }
+  .canvas-help { bottom: 0; font-size: 13px; }
+  .editor-row { gap: 15px; }
+  .flavor-row { max-width: 300px; }
+  .choice, .flavor-choice { min-height: 29px; padding: 0 8px; font-size: 9px; }
+  .below-studio span:last-child { display: none; }
+  .recipient-actions { align-items: start; flex-direction: column; gap: 10px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}

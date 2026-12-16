@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6eee5">
+  <meta name="description" content="Decorate a tiny birthday cake and send a personalized celebration to someone special.">
+  <meta property="og:title" content="Sugarcube — a little cake for you">
+  <meta property="og:description" content="Make a little birthday cake with frosting, fruit, sprinkles, and a handwritten note.">
+  <meta property="og:image" content="https://astafofo.github.io/sugarcube/assets/social-card.svg">
+  <title>Sugarcube — a little cake for you</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Gaegu:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="bakery">
+    <header class="topbar">
+      <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">s</span><span>sugarcube<small>little cake bakery</small></span></a>
+      <span class="top-message"><span aria-hidden="true">✦</span> A small reason to celebrate</span>
+      <button class="share-button" id="share-open" type="button"><span aria-hidden="true">↗</span> Send this cake</button>
+    </header>
+
+    <section class="intro">
+      <div><p class="eyebrow">BAKED FRESH, JUST FOR YOU</p><h1>A little cake<br><em>for a big day.</em></h1></div>
+      <p class="intro-copy">A tiny bento cake with your colors, your words, and just enough frosting to say it all.</p>
+    </section>
+
+    <section class="studio" aria-label="Cake decorating studio">
+      <div class="studio-toolbar">
+        <div><span class="section-label">THE CAKE STAND</span><h2>Make something sweet</h2></div>
+        <div class="toolbar-right"><button class="icon-tool" id="undo" type="button" aria-label="Undo" title="Undo">↶</button><button class="icon-tool" id="redo" type="button" aria-label="Redo" title="Redo">↷</button><button class="icon-tool turn-tool" id="turn-cake" type="button" title="Turn the cake stand"><span aria-hidden="true">⟳</span><span class="download-label">Turn stand</span></button><button class="icon-tool" id="download" type="button" title="Save cake image"><span aria-hidden="true">↓</span><span class="download-label">Save image</span></button></div>
+      </div>
+      <div class="scene">
+        <div class="scene-tag" aria-hidden="true">BIRTHDAY<br>BAKESHOP</div>
+        <div class="canvas-wrap">
+          <canvas id="cake-canvas" width="960" height="640" role="img" aria-label="Personalized birthday cake on a stand. Draw icing on the cake surface or decorate it with fruit and sprinkles."></canvas>
+          <div class="canvas-help" id="canvas-help">Draw icing on top of the cake ✿</div>
+        </div>
+        <div class="order-slip" aria-label="Cake order note">
+          <div class="slip-title"><span>YOUR LITTLE ORDER</span><span aria-hidden="true">✿</span></div>
+          <div class="slip-line"><span>FOR</span><strong id="receipt-name">someone sweet</strong></div>
+          <div class="slip-message" id="receipt-message">a little wish, made with love</div>
+          <div class="slip-bottom"><span id="receipt-flavor">VANILLA</span><span>NO. 01</span></div>
+        </div>
+      </div>
+      <div class="recipient-actions" id="recipient-actions" hidden>
+        <p id="recipient-note">A little cake was made just for you.</p>
+        <button class="button button-pink" id="candle-action" type="button">Light the candles</button>
+      </div>
+      <div class="editor" id="editor">
+        <div class="editor-row">
+          <fieldset class="control-group"><legend>CAKE SHAPE</legend><div class="choice-row"><button type="button" class="choice shape-choice active" data-shape="round" aria-pressed="true">Round</button><button type="button" class="choice shape-choice" data-shape="heart" aria-pressed="false">Heart</button></div></fieldset>
+          <fieldset class="control-group"><legend>CAKE FLAVOUR</legend><div class="choice-row flavor-row"><button type="button" class="flavor-choice active" data-flavor="vanilla" aria-pressed="true">Vanilla</button><button type="button" class="flavor-choice" data-flavor="strawberry" aria-pressed="false">Strawberry</button><button type="button" class="flavor-choice" data-flavor="matcha" aria-pressed="false">Pistachio</button><button type="button" class="flavor-choice" data-flavor="chocolate" aria-pressed="false">Chocolate</button></div></fieldset>
+          <fieldset class="control-group frosting-group"><legend>FROSTING</legend><div class="swatches">
+            <button type="button" class="swatch active" data-frosting="#f6e8d2" style="--swatch:#f6e8d2" aria-label="Vanilla frosting" aria-pressed="true"></button>
+            <button type="button" class="swatch" data-frosting="#f0b5c3" style="--swatch:#f0b5c3" aria-label="Strawberry frosting" aria-pressed="false"></button>
+            <button type="button" class="swatch" data-frosting="#b9d1b3" style="--swatch:#b9d1b3" aria-label="Pistachio frosting" aria-pressed="false"></button>
+            <button type="button" class="swatch" data-frosting="#b9cddd" style="--swatch:#b9cddd" aria-label="Blueberry frosting" aria-pressed="false"></button>
+            <button type="button" class="swatch" data-frosting="#c38e7b" style="--swatch:#c38e7b" aria-label="Chocolate frosting" aria-pressed="false"></button>
+          </div></fieldset>
+        </div>
+        <div class="editor-row second-row">
+          <fieldset class="control-group piping-group"><legend>ICING PIPING</legend><div class="choice-row"><button type="button" class="choice piping-choice active" data-width="7" aria-pressed="true">Fine</button><button type="button" class="choice piping-choice" data-width="13" aria-pressed="false">Classic</button><button type="button" class="choice piping-choice" data-width="21" aria-pressed="false">Puffy</button></div></fieldset>
+          <fieldset class="control-group decoration-group"><legend>ADD A LITTLE EXTRA</legend><div class="choice-row"><button type="button" class="choice add-decoration" data-decoration="berry">＋ Berry</button><button type="button" class="choice add-decoration" data-decoration="sprinkle">＋ Sprinkles</button><button type="button" class="choice" id="add-candle">＋ Candle</button></div></fieldset>
+          <div class="personalize">
+            <label for="birthday-name">FOR SOMEONE</label><input id="birthday-name" maxlength="24" placeholder="A name, a nickname...">
+            <label for="birthday-message">A LITTLE MESSAGE</label><input id="birthday-message" maxlength="48" placeholder="Make a wish, lovely human">
+          </div>
+        </div>
+      </div>
+      <div class="below-studio"><span id="edit-status" role="status" aria-live="polite">A blank little cake, ready for your ideas.</span><span>Made in your browser, just for them.</span></div>
+    </section>
+    <footer><span>Every birthday deserves a tiny cake.</span><span>Handmade with a little frosting and a lot of care.</span></footer>
+  </main>
+  <dialog id="share-dialog" aria-labelledby="share-title">
+    <form method="dialog" class="dialog-close-form"><button class="close-dialog" aria-label="Close">×</button></form>
+    <p class="eyebrow">A LITTLE CELEBRATION</p><h2 id="share-title">Send them a cake.</h2>
+    <p>Your cake and note are carried in the share link. Anyone with the link can read them, so keep private details out.</p>
+    <div class="dialog-actions"><button class="button button-pink" id="copy-share" type="button">Copy cake link</button><button class="button button-outline" id="native-share" type="button">Share…</button></div>
+    <p id="share-status" class="share-status" role="status" aria-live="polite"></p>
+  </dialog>
+</body>
+</html>
