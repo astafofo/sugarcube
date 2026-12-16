@@ -2,6 +2,8 @@
 
 A tiny bento-cake decorating studio for making a personalized birthday treat, then sharing it as an interactive candle-lighting page.
 
+**Live demo:** https://astafofo.github.io/sugarcube/
+
 ## Features
 
 - Round or heart-shaped cakes, four cake flavours, and five frosting colours.
